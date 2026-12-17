@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deva Prasad | BCA Full Stack Development Portfolio</title>
+  <meta name="description" content="Portfolio of Deva Prasad, a first-year BCA (Full Stack Development) student at Jain University.">
+  <meta name="theme-color" content="#080B12">
+
+  <!-- All styling lives in css/style.css -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- If JavaScript is turned off, show everything (no hidden reveal animations) -->
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Deva Prasad - back to top">DP<span>.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#achievements">Achievements</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li><a class="nav-link" href="#activities">Activities</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode">☀</button>
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <!-- Decorative floating programming symbols (hidden from screen readers) -->
+      <div class="floating-code" aria-hidden="true">
+        <span style="--x:6%;--y:22%;--d:0s;--t:9s">&lt;/&gt;</span>
+        <span style="--x:20%;--y:72%;--d:1s;--t:11s">{ }</span>
+        <span style="--x:42%;--y:12%;--d:2s;--t:10s">print()</span>
+        <span style="--x:58%;--y:80%;--d:.5s;--t:12s">#include</span>
+        <span style="--x:75%;--y:18%;--d:1.5s;--t:9s">01101</span>
+        <span style="--x:90%;--y:64%;--d:2.5s;--t:11s">git</span>
+        <span style="--x:34%;--y:46%;--d:3s;--t:13s">SELECT *</span>
+        <span style="--x:84%;--y:40%;--d:.8s;--t:10s">def</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-hello reveal">👋 Hello, I'm</p>
+          <h1 id="hero-title" class="hero-name reveal" style="--d:.08s">
+            <span class="gradient-text">Deva Prasad</span>
+          </h1>
+          <p class="hero-role reveal" style="--d:.16s">BCA Full Stack Development <span class="dot-sep">•</span> Jain University</p>
+          <p class="hero-typing reveal" style="--d:.24s" aria-live="off">
+            Currently learning: <span id="typed-text" class="typed"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-intro reveal" style="--d:.32s">
+            An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.
+          </p>
+
+          <div class="hero-buttons reveal" style="--d:.4s">
+            <button id="resume-btn" class="btn btn-primary" type="button">⬇ Download Resume</button>
+            <a class="btn btn-outline" href="#projects">View My Projects</a>
+          </div>
+
+          <div class="social-row reveal" style="--d:.48s">
+            <a class="social-link js-github" href="https://github.com/DevaPrasad2008" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+              <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+            <a class="social-link js-linkedin" href="#" aria-label="LinkedIn profile">
+              <span class="in-badge" aria-hidden="true">in</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s">
+          <div class="photo-ring">
+            <!-- Profile photo placeholder. Set CONFIG.photo in js/script.js to show your real photo. -->
+            <div class="photo-frame" id="profile-photo" role="img" aria-label="Profile photo placeholder for Deva Prasad">
+              <span class="photo-initials">DP</span>
+              <small>Add your photo</small>
+            </div>
+          </div>
+          <span class="chip chip-1">🎓 BCA • Year 1</span>
+          <span class="chip chip-2">💡 Always learning</span>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Get to know me</p>
+          <h2 id="about-title">About Me</h2>
+          <p class="section-sub">A first-year student with big curiosity — here is my story so far.</p>
+        </header>
+
+        <!-- EDIT: replace the text in each card with your own words -->
+        <div class="about-grid">
+          <article class="card glow-card about-card reveal">
+            <h3><span aria-hidden="true">🎓</span> Educational Background</h3>
+            <p>I'm a first-year BCA student at Jain University, building a strong base in programming, mathematics and computer fundamentals. Before this I completed my higher secondary studies.</p>
+          </article>
+          <article class="card glow-card about-card reveal" style="--d:.08s">
+            <h3><span aria-hidden="true">🧭</span> Why I Chose BCA</h3>
+            <p>I enjoy creating things with code, and BCA gives me a mix of theory and hands-on practice. It is the right first step towards a career in software development.</p>
+          </article>
+          <article class="card glow-card about-card reveal" style="--d:.16s">
+            <h3><span aria-hidden="true">🔬</span> Interest in Computer Science</h3>
+            <p>I'm curious about what happens behind the screen — how a web page loads, how data is stored, and how a few lines of logic can solve real problems.</p>
+          </article>
+          <article class="card glow-card about-card reveal">
+            <h3><span aria-hidden="true">⌨️</span> Programming Interests</h3>
+            <p>Web development with HTML, CSS and JavaScript, small Python programs, and practising logic with C and Java.</p>
+          </article>
+          <article class="card glow-card about-card reveal" style="--d:.08s">
+            <h3><span aria-hidden="true">🎯</span> Learning Goals</h3>
+            <p>Do well in my semesters, build at least one project every semester, practise problem-solving regularly, and get comfortable with Git and GitHub.</p>
+          </article>
+          <article class="card glow-card about-card reveal" style="--d:.16s">
+            <h3><span aria-hidden="true">🚀</span> Career Aspirations</h3>
+            <p>I'd like to grow into a full stack developer — starting with small projects and internships, and learning something new every single semester.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <!-- data-nav="about" makes the "About" link stay highlighted while this section is on screen -->
+    <section class="section section-alt" id="education" data-nav="about" aria-labelledby="edu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">My journey</p>
+          <h2 id="edu-title">Education</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot is-current" aria-hidden="true"></span>
+            <div class="card glow-card timeline-card">
+              <span class="badge badge-live">Current</span>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline-meta">First Year • Full Stack Development</p>
+              <p>Jain University</p>
+              <p class="muted">Building a foundation in programming, databases, networks and web development.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" style="--d:.08s">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="card glow-card timeline-card">
+              <h3>Higher Secondary Education</h3>
+              <!-- EDIT: add your school name, board/stream and year -->
+              <p class="timeline-meta">[School name] • [Board / Stream] • [Year of passing]</p>
+              <p class="muted">Previous academic qualification before joining BCA.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" style="--d:.16s">
+            <span class="timeline-dot is-future" aria-hidden="true"></span>
+            <div class="card glow-card timeline-card">
+              <h3>Expected Graduation</h3>
+              <!-- EDIT: change the year if your course length is different -->
+              <p class="timeline-meta">2029 (expected)</p>
+              <p class="muted">Goal: graduate with strong fundamentals, real projects and practical experience.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What I'm learning</p>
+          <h2 id="skills-title">Technical Skills</h2>
+          <p class="section-sub">These levels are <strong>sample values</strong>. Use “Edit skills” to adjust levels, remove things you haven't learned yet, or add new ones. Changes are saved in your browser.</p>
+        </header>
+
+        <div class="skills-toolbar reveal">
+          <button id="edit-skills-btn" class="btn btn-outline btn-sm" type="button" aria-pressed="false">✎ Edit skills</button>
+        </div>
+
+        <!-- Editing tools (hidden until "Edit skills" is clicked) -->
+        <div id="skill-tools" class="card skill-tools" hidden>
+          <form id="skill-form" class="skill-form">
+            <label class="field-inline">
+              <span>New skill</span>
+              <input id="new-skill-name" type="text" maxlength="30" placeholder="e.g. React basics" required>
+            </label>
+            <label class="field-inline">
+              <span>Category</span>
+              <select id="new-skill-group"></select>
+            </label>
+            <label class="field-inline">
+              <span>Level</span>
+              <select id="new-skill-level">
+                <option value="25">Just started</option>
+                <option value="50" selected>Learning</option>
+                <option value="75">Comfortable</option>
+              </select>
+            </label>
+            <button class="btn btn-primary btn-sm" type="submit">+ Add</button>
+          </form>
+          <button id="reset-skills-btn" class="btn btn-ghost btn-sm" type="button">↺ Reset to defaults</button>
+        </div>
+
+        <!-- Skill cards are created by script.js (see DEFAULT_SKILLS) -->
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ACHIEVEMENTS (featured) ===================== -->
+    <section class="section section-featured" id="achievements" aria-labelledby="ach-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow-gold">★ The heart of my portfolio ★</p>
+          <h2 id="ach-title">Achievements</h2>
+          <p class="section-sub">Milestones from my BCA journey, grouped by category.</p>
+          <p class="notice"><strong>Heads-up:</strong> every card below marked <span class="badge badge-sample">Sample</span> is a placeholder, not a real achievement. Replace each one with a genuine entry in <code>js/script.js</code>.</p>
+        </header>
+
+        <div id="ach-tabs" class="tabs reveal" role="group" aria-label="Filter achievements by category"></div>
+        <div id="ach-grid" class="ach-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Things I build</p>
+          <h2 id="proj-title">Projects</h2>
+          <p class="section-sub">Beginner-friendly project ideas. Cards marked “Sample idea” are placeholders — update them as you build the real thing.</p>
+        </header>
+
+        <div id="proj-tabs" class="tabs reveal" role="group" aria-label="Filter projects by type"></div>
+        <div id="proj-grid" class="proj-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section class="section section-alt" id="certifications" aria-labelledby="cert-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Proof of learning</p>
+          <h2 id="cert-title">Certifications</h2>
+          <p class="section-sub">Placeholders only — replace with certificates you have actually earned.</p>
+        </header>
+        <div id="cert-grid" class="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== WORKSHOPS & ACTIVITIES ===================== -->
+    <section class="section" id="activities" aria-labelledby="act-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Beyond the classroom</p>
+          <h2 id="act-title">Workshops &amp; Activities</h2>
+          <p class="section-sub">A timeline of participation. Entries marked Sample are placeholders.</p>
+        </header>
+        <ol id="act-timeline" class="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Let's connect</p>
+          <h2 id="contact-title">Contact Me</h2>
+          <p class="section-sub">Questions, collaboration ideas or advice for a beginner? I'd love to hear from you.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="contact-list">
+              <li class="card glow-card contact-item">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <div><strong>Email</strong><br><a class="js-email" href="mailto:your.email@example.com">your.email@example.com</a></div>
+              </li>
+              <li class="card glow-card contact-item">
+                <span class="contact-icon" aria-hidden="true"><span class="in-badge">in</span></span>
+                <div><strong>LinkedIn</strong><br><a class="js-linkedin" href="#">Add your LinkedIn link</a></div>
+              </li>
+              <li class="card glow-card contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                </span>
+                <div><strong>GitHub</strong><br><a class="js-github" href="https://github.com/DevaPrasad2008" target="_blank" rel="noopener noreferrer">github.com/DevaPrasad2008</a></div>
+              </li>
+              <li class="card glow-card contact-item">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <!-- EDIT (optional): add your city, or delete this whole <li> -->
+                <div><strong>Location</strong><br><span class="muted">[Your city, State, India]</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="card contact-form reveal" style="--d:.1s" novalidate>
+            <h3>Send a message</h3>
+
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" aria-describedby="cf-name-error">
+              <span class="field-error" id="cf-name-error" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" aria-describedby="cf-email-error">
+              <span class="field-error" id="cf-email-error" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" aria-describedby="cf-subject-error">
+              <span class="field-error" id="cf-subject-error" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" aria-describedby="cf-message-error"></textarea>
+              <span class="field-error" id="cf-message-error" role="alert"></span>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Send Message ✉</button>
+            <p id="form-status" class="form-status" role="status"></p>
+            <p class="form-note">This site has no server. After validation, the form opens <em>your own email app</em> with the message filled in.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Deva Prasad. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button (shown after scrolling down) -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <!-- Preview pop-up used for certificates and achievement proofs -->
+  <dialog id="preview-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close preview">✕</button>
+      <p id="modal-kind" class="eyebrow"></p>
+      <h3 id="modal-title"></h3>
+      <div id="modal-media" class="modal-media"></div>
+      <p id="modal-note" class="muted"></p>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </dialog>
+
+  <!-- Small message that pops up at the bottom of the screen -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- All interactivity lives in js/script.js -->
+  <script src="js/script.js"></script>
+</body>
+</html>
